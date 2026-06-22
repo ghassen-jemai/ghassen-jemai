@@ -1,16 +1,27 @@
-## Hi there 👋
+# Ghassen Jemaï
 
-<!--
-**ghassen-jemai/ghassen-jemai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computational Materials Scientist working in electronic transport, condensed matter physics, and computational materials science.
 
-Here are some ideas to get you started:
+## Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Density Functional Theory (DFT)
+- Quantum ESPRESSO
+- Electronic Transport
+- Anderson Localization
+- Tight-Binding Modeling
+- 2D Materials
+- Photovoltaics
+- Exciton Diffusion
+- Machine Learning for Materials
+
+## Tools
+
+- Linux
+- Python
+- Quantum ESPRESSO
+- XCrySDen
+- Git
+
+## Current Goal
+
+Building open-source tools, tutorials, and reproducible workflows for computational materials research.
